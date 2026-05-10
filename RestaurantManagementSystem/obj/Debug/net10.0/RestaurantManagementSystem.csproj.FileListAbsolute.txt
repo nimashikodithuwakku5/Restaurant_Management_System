@@ -1,0 +1,14 @@
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\bin\Debug\net10.0\RestaurantManagementSystem.exe
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\bin\Debug\net10.0\RestaurantManagementSystem.deps.json
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\bin\Debug\net10.0\RestaurantManagementSystem.runtimeconfig.json
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\bin\Debug\net10.0\RestaurantManagementSystem.dll
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\bin\Debug\net10.0\RestaurantManagementSystem.pdb
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\RestaurantManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\RestaurantManagementSystem.AssemblyInfoInputs.cache
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\RestaurantManagementSystem.AssemblyInfo.cs
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\RestaurantManagementSystem.csproj.CoreCompileInputs.cache
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\RestaurantManagementSystem.dll
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\refint\RestaurantManagementSystem.dll
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\RestaurantManagementSystem.pdb
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\RestaurantManagementSystem.genruntimeconfig.cache
+D:\C#\RestaurantManagementSystem\RestaurantManagementSystem\obj\Debug\net10.0\ref\RestaurantManagementSystem.dll
